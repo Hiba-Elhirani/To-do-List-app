@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
+    
+}
+.container {
+    max-width: 350px;
+    width: 100%;
+    box-shadow: 5px 10px 12px rgba(0, 0, 0, 0.3) ;
+    background-color: white;
+    padding: 15px 0;
+    
+}
+.switch-theme img {
+    width: 35px;
+    height: 35px;
+    margin: 15px;
+    cursor: pointer;
+}
+.input-box {
+    width: 300px;
+    border: none;
+    outline: none;
+    background-color: rgb(240, 238, 238);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 23px;
+    padding: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+    
+}
+.input-box input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+.input-box img {
+    width: 25px;
+    height: 25px;
+    background-color: #457fca;
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 30px;
+}
+.TO-DO {
+   margin-left: 3rem;
+   margin-top: 20px;
+   display: flex;
+   gap: 10px;
+   flex-direction: column;
+   cursor: pointer;
+}
+.TO-DO h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: -20px;
+}
+.TO-DO ul {
+    list-style: none;
+    position: relative;
+    left: -27px;
+}
+.dark-mode .list-container li {
+    background-color: lightgray;
+}
+.TO-DO ul li {
+    margin-top: 5px;
+    border: 1px solid lightgrey;
+    outline: none;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 2.5rem;
+    user-select: none;
+}
+.TO-DO ul li::before {
+    content: "";
+    position: absolute;
+    background-image: url(imgs/circle-uncheck.svg);
+    background-position: center;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    left: 15px;
+}
+ul li span {
+    position: absolute;
+    right: 10px;
+    bottom: -2px;
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+    line-height: 40px;
+    text-align: center;
+}
+.completed {
+   margin-left: 3rem;
+   margin-top: 4rem;
+   display: flex;
+   gap: 10px;
+   flex-direction: column;
+   cursor: pointer;
+}
+.completed h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: -20px;
+}
+.completed ul {
+    list-style: none;
+    position: relative;
+    left: -36px;
+}
+.dark-mode .list-completed .checked::before {
+    content: "";
+    position: absolute;
+    background-image: url(imgs/circle-check-solid-full2.svg);
+    background-position: center;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    left: 16px;
+    bottom: -3px;
+   
+}
+.completed ul li {
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    padding-left: 2.5rem;
+    margin-top: 10px;
+}
+.completed ul .checked {
+    text-decoration: line-through;
+    font-size: 13px;
+    color: rgb(168, 166, 166);
+} 
+
+.completed ul .checked::before {
+    content: "";
+    position: absolute;
+    background-image: url(imgs/circle-check-solid-full.svg);
+    background-position: center;
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    left: 16px;
+    bottom: -3px;
+}
+.TO-DO ul li, .completed ul li {
+  position: relative;
+}

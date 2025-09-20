@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="switch-theme">
+          <img id="image" src="imgs/moon-regular-full.svg" alt="Light Mode" >
+        </div>
+        <div class="input-box">
+            <input type="text" placeholder="Add Item" id="input">
+            <img onclick="addItems()" src="imgs/plus-solid.svg" id="input-icon">
+        </div>
+        <div class="TO-DO">
+         <h4>TO DO</h4>
+         <ul class="list-container">
+            <!--<li>Html</li>
+            <li>Css</li>
+            <li>JS</li>-->
+         </ul>
+        </div>
+        <div class="completed">
+         <h4>COMPLETED</h4>
+         <ul class="list-completed">
+            <!--<li class="checked">Html</li>
+            <li>Css</li>-->
+            
+         </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
